@@ -12,7 +12,7 @@ function AboutSection() {
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 leading-tight">
             Why You Should
             <br />
-            <span className="text-[#D18508]">Choose Rolling Stone</span>
+            <span className="text-[#D18508]">Choose Us</span>
           </h2>
 
           <p className="mt-6 text-gray-600 leading-relaxed">

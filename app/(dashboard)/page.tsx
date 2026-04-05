@@ -6,6 +6,7 @@ import WhyChooseUs from "@/components/layout/WhyChooseUs";
 import CTASection from "@/components/layout/CTASection";
 import AboutSection from "@/components/layout/AboutSection";
 import ServiceSection from "@/components/layout/ServiceSection";
+import LandSection from "@/components/property/LandSection";
 
 const Page = () => {
   return (
@@ -14,7 +15,8 @@ const Page = () => {
         <AboutSection />
         <ServiceSection />
         <SearchSection />
-        <FeaturedProperties />
+        <LandSection />
+        {/* <FeaturedProperties /> */}
         <WhyChooseUs />
         <CTASection />
       </div>
