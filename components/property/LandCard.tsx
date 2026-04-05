@@ -11,6 +11,7 @@ interface LandCardProps {
   price: string;
   size: string;
   titleDoc: string;
+  slug: string;
   mapLink: string;
 }
 
@@ -21,6 +22,7 @@ export default function LandCard({
   price,
   size,
   titleDoc,
+    slug,
   mapLink,
 }: LandCardProps) {
   const [liked, setLiked] = useState(false);
@@ -92,7 +94,7 @@ export default function LandCard({
         </div>
 
         <Link
-            href={`/properties/${title.toLowerCase().replace(/\s+/g, "-")}`}
+            href={`/properties/${slug}`}
             className="block text-center w-full mt-4 bg-[#D18508] text-white py-2 rounded-lg"
             >
             View Details

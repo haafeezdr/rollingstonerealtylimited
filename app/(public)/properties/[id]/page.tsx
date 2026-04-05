@@ -1,6 +1,20 @@
+import { getProperty } from "@/lib/properties";
+import PropertyGallery from "@/components/property/PropertyGallery";
 import { MapPin } from "lucide-react";
 
-export default function LandDetailsPage() {
+export default async function LandDetailsPage({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
+  const { id } = await params;
+
+  const property = await getProperty(id);
+
+  if (!property) {
+    return <div className="p-10">Property not found</div>;
+  }
+
   return (
     <section className="py-24">
       <div className="max-w-7xl mx-auto px-6">
@@ -9,40 +23,32 @@ export default function LandDetailsPage() {
         <div className="grid md:grid-cols-2 gap-12">
 
           {/* IMAGE GALLERY */}
-          <div>
-            <img
-              src="/images/land1.jpg"
-              className="w-full h-[400px] object-cover rounded-xl"
-            />
-
-            <div className="grid grid-cols-3 gap-4 mt-4">
-              <img src="/images/land1.jpg" className="rounded-lg" />
-              <img src="/images/land1.jpg" className="rounded-lg" />
-              <img src="/images/land1.jpg" className="rounded-lg" />
-            </div>
-          </div>
+          <PropertyGallery images={property.images} />
 
           {/* DETAILS */}
           <div>
             <h1 className="text-4xl font-bold">
-              Greenwood Estate
+              {property.title}
             </h1>
 
             <div className="flex items-center gap-2 text-gray-500 mt-3">
               <MapPin size={18} />
-              Epe, Lagos
+              {property.location}
             </div>
 
             <p className="text-3xl font-bold text-[#D18508] mt-6">
-              ₦3,500,000 per plot
+              ₦{property.price.toLocaleString()} per plot
             </p>
 
             {/* INFO */}
             <div className="mt-6 space-y-2 text-gray-700">
-              <p><strong>Plot Size:</strong> 500 sqm</p>
-              <p><strong>Title:</strong> C of O</p>
-              <p><strong>Infrastructure:</strong> Road, Electricity, Drainage</p>
-              <p><strong>Payment Plan:</strong> 6 months installment</p>
+              <p>
+                <strong>Plot Size:</strong> {property.size} sqm
+              </p>
+
+              <p>
+                <strong>Title:</strong> {property.titleDoc}
+              </p>
             </div>
 
             {/* BUTTONS */}
@@ -61,35 +67,81 @@ export default function LandDetailsPage() {
                 WhatsApp
               </a>
             </div>
-
           </div>
-
         </div>
 
         {/* DESCRIPTION */}
+        {property.description && (
+          <div className="mt-16">
+            <h2 className="text-2xl font-semibold mb-4">
+              Description
+            </h2>
+
+            <p className="text-gray-600 leading-relaxed">
+              {property.description}
+            </p>
+          </div>
+        )}
+
+        {/* PAYMENT PLAN */}
         <div className="mt-16">
-          <h2 className="text-2xl font-semibold mb-4">
-            Description
+          <h2 className="text-2xl font-semibold mb-6">
+            Payment Plan
           </h2>
 
-          <p className="text-gray-600 leading-relaxed">
-            Greenwood Estate is located in the fast-developing corridor of Epe.
-            The estate offers secure land investment with proper documentation
-            and modern infrastructure.
-          </p>
+          <div className="grid md:grid-cols-2 gap-6">
+            
+            {/* Outright */}
+            <div className="border rounded-xl p-6 bg-white shadow-sm">
+              <h3 className="text-xl font-semibold mb-2">
+                Outright Payment
+              </h3>
+
+              <p className="text-gray-600">
+                Pay the full amount and secure your plot immediately
+                with no additional charges.
+              </p>
+
+              <p className="text-[#D18508] font-bold mt-3">
+                ₦{property.price.toLocaleString()} per plot
+              </p>
+            </div>
+
+            {/* Installment */}
+            <div className="border rounded-xl p-6 bg-white shadow-sm">
+              <h3 className="text-xl font-semibold mb-2">
+                Installment Payment
+              </h3>
+
+              <p className="text-gray-600">
+                Flexible installment payment available within
+                3 - 6 months with minimal interest.
+              </p>
+
+              <ul className="mt-3 text-gray-600 space-y-1">
+                <li>• Initial Deposit: 30%</li>
+                <li>• Duration: Up to 6 months</li>
+                <li>• Flexible schedule</li>
+              </ul>
+            </div>
+
+          </div>
         </div>
 
         {/* MAP */}
-        <div className="mt-16">
-          <h2 className="text-2xl font-semibold mb-4">
-            Location Map
-          </h2>
+        {property.mapLink && (
+          <div className="mt-16">
+            <h2 className="text-2xl font-semibold mb-4">
+              Location Map
+            </h2>
 
-          <iframe
-            src="https://maps.google.com/maps?q=epe%20lagos&t=&z=13&ie=UTF8&iwloc=&output=embed"
-            className="w-full h-[400px] rounded-xl"
-          />
-        </div>
+            <iframe
+              src={property.mapLink}
+              className="w-full h-[400px] rounded-xl"
+              loading="lazy"
+            />
+          </div>
+        )}
 
       </div>
     </section>
