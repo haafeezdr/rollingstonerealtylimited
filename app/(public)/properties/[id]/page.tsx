@@ -37,13 +37,13 @@ export default async function LandDetailsPage({
             </div>
 
             <p className="text-3xl font-bold text-[#D18508] mt-6">
-              ₦{property.price.toLocaleString()} per plot
+              {property.price.toLocaleString()} 
             </p>
 
             {/* INFO */}
             <div className="mt-6 space-y-2 text-gray-700">
               <p>
-                <strong>Plot Size:</strong> {property.size} sqm
+                <strong>Plot Sizes:</strong> {property.size}
               </p>
 
               <p>
@@ -51,22 +51,6 @@ export default async function LandDetailsPage({
               </p>
             </div>
 
-            {/* BUTTONS */}
-            <div className="flex gap-4 mt-8">
-              <a
-                href="tel:+2348012345678"
-                className="bg-[#0B0F5C] text-white px-6 py-3 rounded-lg"
-              >
-                Call Now
-              </a>
-
-              <a
-                href="https://wa.me/2348012345678"
-                className="bg-green-500 text-white px-6 py-3 rounded-lg"
-              >
-                WhatsApp
-              </a>
-            </div>
           </div>
         </div>
 
@@ -115,11 +99,11 @@ export default async function LandDetailsPage({
 
               <p className="text-gray-600">
                 Flexible installment payment available within
-                3 - 6 months with minimal interest.
+                3 - 6 months with no added interest.
               </p>
 
               <ul className="mt-3 text-gray-600 space-y-1">
-                <li>• Initial Deposit: 30%</li>
+                <li>• Initial Deposit: 50%</li>
                 <li>• Duration: Up to 6 months</li>
                 <li>• Flexible schedule</li>
               </ul>
@@ -136,7 +120,9 @@ export default async function LandDetailsPage({
             </h2>
 
             <iframe
-              src={property.mapLink}
+              src={`https://www.google.com/maps?q=${encodeURIComponent(
+                property.location
+              )}&output=embed`}
               className="w-full h-[400px] rounded-xl"
               loading="lazy"
             />

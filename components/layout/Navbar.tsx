@@ -7,12 +7,11 @@ export default function Navbar() {
   return (
     <header className="border-b sticky top-0 bg-white z-50">
       <div className="container mx-auto px-24 h-24 flex items-center justify-between">
-        <Image src="/images/logo.png" alt="Rolling Stone Realty" width={200} height={80} className="w-auto h-auto"/>
+          <Link href="/" data-scroll-behavior="smooth" className="text-xl hover:text-[#D18508]">
+              <Image src="/images/logo.png" alt="Rolling Stone Realty" width={200} height={80} className="w-auto h-auto"/>
+          </Link>
 
           <nav className="hidden md:flex gap-10">
-            <Link href="/" data-scroll-behavior="smooth" className="text-xl hover:text-[#D18508]">
-              Home
-            </Link>
 
             <Link href="/#about" data-scroll-behavior="smooth" className="text-xl hover:text-[#D18508]">
               About
@@ -27,8 +26,8 @@ export default function Navbar() {
               Properties
             </Link>
 
-            <Link href="/#agents" data-scroll-behavior="smooth" className="text-xl hover:text-[#D18508]">
-              Agents
+            <Link href="/#team" data-scroll-behavior="smooth" className="text-xl hover:text-[#D18508]">
+              Team
             </Link>
 
           </nav>

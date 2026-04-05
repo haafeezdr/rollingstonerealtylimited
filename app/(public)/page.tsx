@@ -1,10 +1,10 @@
 
 import Hero from "@/components/layout/Hero";
-import WhyChooseUs from "@/components/layout/WhyChooseUs";
 import CTASection from "@/components/layout/CTASection";
 import AboutSection from "@/components/layout/AboutSection";
 import ServiceSection from "@/components/layout/ServiceSection";
 import LandSection from "@/components/property/LandSection";
+import TeamSection from "@/components/team/TeamSection";
 
 const Page = () => {
   return (
@@ -13,7 +13,7 @@ const Page = () => {
         <AboutSection />
         <ServiceSection />
         <LandSection />
-        <WhyChooseUs />
+        <TeamSection />
         <CTASection />
       </div>
   );

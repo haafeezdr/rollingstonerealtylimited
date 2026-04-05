@@ -1,6 +1,7 @@
 "use client";
 
 import CountUp from "react-countup";
+import WhyChooseUs from "./WhyChooseUs";
 
 function AboutSection() {
   return (
@@ -70,6 +71,7 @@ function AboutSection() {
         </div>
 
       </div>
+      <WhyChooseUs />
     </section>
   )
 }

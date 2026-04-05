@@ -20,7 +20,7 @@ export default function DashboardLayout({
     <div className="flex min-h-screen">
       
       {/* SIDEBAR */}
-      <aside className="w-64 bg-[#0B0F5C] text-white p-6">
+      <aside className="w-64 bg-white text-gray-800 p-6">
         <h2 className="text-xl font-bold mb-8">
           Admin Panel
         </h2>
@@ -28,6 +28,8 @@ export default function DashboardLayout({
         <nav className="flex flex-col gap-4">
           <Link href="/admin">Properties</Link>
           <Link href="/admin/upload">Upload Property</Link>
+          <Link href="/admin/team">Team</Link>
+          <Link href="/admin/team/upload">Upload Team</Link>
         </nav>
 
         <button
