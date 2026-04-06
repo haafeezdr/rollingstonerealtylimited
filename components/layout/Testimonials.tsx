@@ -43,14 +43,16 @@ export default function Testimonials() {
         </p>
       </div>
 
+
+
       {/* scrolling container */}
       <div className="relative">
-        <div className="flex gap-6 animate-scroll whitespace-nowrap">
+        <div className="flex gap-4 md:gap-6 animate-scroll">
           {[...testimonials, ...testimonials].map((item, index) => (
             <div
-                key={index}
-                className="min-w-[320px] md:min-w-[420px] bg-white rounded-2xl p-6 shadow-sm flex flex-col justify-between"
-        >
+                key={`${item.name}-${index}`}
+                className="min-w-[280px] sm:min-w-[320px] md:min-w-[420px] bg-white rounded-2xl p-5 md:p-6 shadow-sm flex flex-col justify-between whitespace-normal"
+            >
               <div className="flex gap-1 text-[#D18508] mb-3">
                 {"★★★★★"}
               </div>
@@ -77,25 +79,6 @@ export default function Testimonials() {
           ))}
         </div>
       </div>
-
-      <style jsx>{`
-        .animate-scroll {
-          animation: scroll 30s linear infinite;
-        }
-
-                .animate-scroll:hover {
-        animation-play-state: paused;
-        }
-
-        @keyframes scroll {
-          0% {
-            transform: translateX(0);
-          }
-          100% {
-            transform: translateX(-50%);
-          }
-        }
-      `}</style>
     </section>
   );
 }
