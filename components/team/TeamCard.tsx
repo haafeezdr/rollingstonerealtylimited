@@ -55,6 +55,13 @@ export default function TeamCard({
         </div>
 
       </div>
+        <h3 className="text-lg text-center font-semibold">
+          {name}
+        </h3>
+
+        <p className="text-sm text-center mb-4">
+          {role}
+        </p>
     </div>
   );
 }

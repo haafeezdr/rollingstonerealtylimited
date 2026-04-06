@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { databases, storage } from "@/lib/appwrite";
+import { databases } from "@/lib/appwrite";
 import { ID } from "appwrite";
 import { useRouter } from "next/navigation";
 
@@ -31,13 +31,16 @@ export default function UploadTeam() {
       let imageUrl = "";
 
       if (file) {
-        const res = await storage.createFile(
-          process.env.NEXT_PUBLIC_APPWRITE_BUCKET_ID!,
-          ID.unique(),
-          file
-        );
+        const formData = new FormData();
+        formData.append("file", file);
 
-        imageUrl = `${process.env.NEXT_PUBLIC_APPWRITE_ENDPOINT}/storage/buckets/${process.env.NEXT_PUBLIC_APPWRITE_BUCKET_ID}/files/${res.$id}/view?project=${process.env.NEXT_PUBLIC_APPWRITE_PROJECT_ID}`;
+        const res = await fetch("/api/upload", {
+          method: "POST",
+          body: formData,
+        });
+
+        const data = await res.json();
+        imageUrl = data.secure_url;
       }
 
       await databases.createDocument(
@@ -51,7 +54,7 @@ export default function UploadTeam() {
         }
       );
 
-      router.push("/admin");
+      router.push("/admin/team");
     } catch (error) {
       console.error(error);
       alert("Upload failed");
@@ -68,40 +71,15 @@ export default function UploadTeam() {
         onSubmit={handleSubmit}
         className="space-y-4 bg-white p-6 rounded-xl shadow"
       >
-        <input
-          name="name"
-          placeholder="Full Name"
-          className="input"
-          onChange={handleChange}
-        />
-
-        <input
-          name="role"
-          placeholder="Role"
-          className="input"
-          onChange={handleChange}
-        />
-
-        <input
-          name="email"
-          placeholder="Email"
-          className="input"
-          onChange={handleChange}
-        />
-
-        <input
-          name="whatsapp"
-          placeholder="WhatsApp (234...)"
-          className="input"
-          onChange={handleChange}
-        />
+        <input name="name" placeholder="Full Name" className="input" onChange={handleChange}/>
+        <input name="role" placeholder="Role" className="input" onChange={handleChange}/>
+        <input name="email" placeholder="Email" className="input" onChange={handleChange}/>
+        <input name="whatsapp" placeholder="WhatsApp (234...)" className="input" onChange={handleChange}/>
 
         <input
           type="file"
           className="input"
-          onChange={(e) =>
-            setFile(e.target.files?.[0] || null)
-          }
+          onChange={(e) => setFile(e.target.files?.[0] || null)}
         />
 
         <button className="bg-[#D18508] text-white py-3 w-full rounded-lg">

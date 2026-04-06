@@ -30,6 +30,7 @@ export default function DashboardLayout({
           <Link href="/admin/upload">Upload Property</Link>
           <Link href="/admin/team">Team</Link>
           <Link href="/admin/team/upload">Upload Team</Link>
+          <Link href="/admin/hero">Hero Section</Link>
         </nav>
 
         <button

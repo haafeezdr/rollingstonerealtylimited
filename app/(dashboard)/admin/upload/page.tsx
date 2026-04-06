@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { databases, storage } from "@/lib/appwrite";
+import { databases } from "@/lib/appwrite";
 import { ID } from "appwrite";
 import { useRouter } from "next/navigation";
 
@@ -37,15 +37,16 @@ export default function UploadProperty() {
 
       if (files) {
         for (let file of Array.from(files)) {
-          const res = await storage.createFile(
-            process.env.NEXT_PUBLIC_APPWRITE_BUCKET_ID!,
-            ID.unique(),
-            file
-          );
+          const formData = new FormData();
+          formData.append("file", file);
 
-          const url = `${process.env.NEXT_PUBLIC_APPWRITE_ENDPOINT}/storage/buckets/${process.env.NEXT_PUBLIC_APPWRITE_BUCKET_ID}/files/${res.$id}/view?project=${process.env.NEXT_PUBLIC_APPWRITE_PROJECT_ID}`;
+          const res = await fetch("/api/upload", {
+            method: "POST",
+            body: formData,
+          });
 
-          uploadedImages.push(url);
+          const data = await res.json();
+          uploadedImages.push(data.secure_url);
         }
       }
 
@@ -72,8 +73,10 @@ export default function UploadProperty() {
         Upload Land Property
       </h1>
 
-      <form onSubmit={handleSubmit} className="space-y-4 bg-white p-6 rounded-xl shadow">
-        
+      <form
+        onSubmit={handleSubmit}
+        className="space-y-4 bg-white p-6 rounded-xl shadow"
+      >
         <input name="title" placeholder="Estate Name" className="input" onChange={handleChange} />
         <input name="slug" placeholder="Slug (greenwood-estate)" className="input" onChange={handleChange} />
         <input name="location" placeholder="Location" className="input" onChange={handleChange} />
@@ -99,7 +102,6 @@ export default function UploadProperty() {
         <button className="bg-[#0B0F5C] text-white w-full py-3 rounded-lg">
           Upload Property
         </button>
-
       </form>
     </div>
   );

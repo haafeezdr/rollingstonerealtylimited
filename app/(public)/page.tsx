@@ -1,20 +1,22 @@
 
 import Hero from "@/components/layout/Hero";
-import CTASection from "@/components/layout/CTASection";
 import AboutSection from "@/components/layout/AboutSection";
 import ServiceSection from "@/components/layout/ServiceSection";
 import LandSection from "@/components/property/LandSection";
 import TeamSection from "@/components/team/TeamSection";
+import Testimonials from "@/components/layout/Testimonials";
+import FAQ from "@/components/layout/FAQ";
 
 const Page = () => {
   return (
-      <div className="flex flex-col gap-16">
+      <div className="flex flex-col">
         <Hero />
         <AboutSection />
         <ServiceSection />
         <LandSection />
         <TeamSection />
-        <CTASection />
+        <Testimonials />
+        <FAQ />
       </div>
   );
 };
