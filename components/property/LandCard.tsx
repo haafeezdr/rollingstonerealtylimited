@@ -22,7 +22,7 @@ export default function LandCard({
   price,
   size,
   titleDoc,
-    slug,
+  slug,
   mapLink,
 }: LandCardProps) {
   const [liked, setLiked] = useState(false);
@@ -32,19 +32,19 @@ export default function LandCard({
     setIndex((prev) => (prev + 1) % images.length);
 
   return (
-    <div className="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition group">
+    <div className="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition group flex flex-col h-full">
       
       {/* IMAGE CAROUSEL */}
       <div className="relative">
         <img
-          src={images[index]}
-          className="h-60 w-full object-cover"
-        />
+          src={images[index] || images[0]}
+          alt={title}
+          className="h-48 sm:h-52 md:h-60 w-full object-cover"
+          />
 
-        {/* Favorite */}
         <button
           onClick={() => setLiked(!liked)}
-          className="absolute top-4 right-4 bg-white p-2 rounded-full shadow"
+          className="absolute top-3 right-3 md:top-4 md:right-4 bg-white p-2 rounded-full shadow"
         >
           <Heart
             size={18}
@@ -52,16 +52,14 @@ export default function LandCard({
           />
         </button>
 
-        {/* Badge */}
-        <span className="absolute top-4 left-4 bg-[#D18508] text-white text-xs px-3 py-1 rounded-full">
+        <span className="absolute top-3 left-3 md:top-4 md:left-4 bg-[#D18508] text-white text-xs px-2 md:px-3 py-1 rounded-full">
           Land For Sale
         </span>
 
-        {/* Next image */}
         {images.length > 1 && (
           <button
             onClick={nextImage}
-            className="absolute bottom-4 right-4 bg-black/60 text-white px-2 py-1 rounded"
+            className="absolute bottom-3 right-3 md:bottom-4 md:right-4 bg-black/60 text-white px-2 py-1 rounded"
           >
             →
           </button>
@@ -69,35 +67,37 @@ export default function LandCard({
       </div>
 
       {/* CONTENT */}
-      <div className="p-5">
-        <h3 className="text-lg font-semibold">{title}</h3>
+      <div className="p-4 md:p-5 flex flex-col flex-grow">
+        <h3 className="text-base md:text-lg font-semibold line-clamp-2">
+          {title}
+        </h3>
 
-        {/* Location */}
         <a
           href={mapLink}
           target="_blank"
           className="flex items-center gap-2 text-gray-500 mt-2"
         >
           <MapPin size={16} />
-          <span className="text-sm">{location}</span>
+          <span className="text-xs md:text-sm line-clamp-1">
+            {location}
+          </span>
         </a>
 
-        {/* Price */}
-        <p className="text-xl font-bold text-[#D18508] mt-3">
+        <p className="text-lg md:text-xl font-bold text-[#D18508] mt-2 md:mt-3">
           {price}
         </p>
 
-        {/* Info */}
-        <div className="mt-3 text-sm text-gray-600 space-y-1">
+        <div className="mt-2 md:mt-3 text-xs md:text-sm text-gray-600 space-y-1">
           <p><strong>Plot Size:</strong> {size}</p>
           <p><strong>Title:</strong> {titleDoc}</p>
         </div>
 
+        {/* Push button to bottom */}
         <Link
-            href={`/properties/${slug}`}
-            className="block text-center w-full mt-4 bg-[#D18508] text-white py-2 rounded-lg"
-            >
-            View Details
+          href={`/properties/${slug}`}
+          className="block text-center w-full mt-auto pt-4 bg-[#D18508] text-white py-2 rounded-lg text-sm md:text-base"
+        >
+          View Details
         </Link>
       </div>
     </div>

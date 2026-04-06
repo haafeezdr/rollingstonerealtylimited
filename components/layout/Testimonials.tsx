@@ -34,7 +34,7 @@ export default function Testimonials() {
     <section className="py-20 bg-[#D18508] overflow-hidden">
       <div className="text-center mb-12 px-4">
         <h2 className="text-4xl md:text-5xl font-bold">
-          Trusted by smart{" "}
+          Trusted by Smart{" "}
           <span className="text-white">Investors and Firsttime buyers.</span>
         </h2>
         <p className="mt-4 text-white max-w-2xl mx-auto">
