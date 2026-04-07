@@ -87,7 +87,7 @@ export default async function LandDetailsPage({
               </p>
 
               <p className="text-[#D18508] font-bold mt-3">
-                ₦{property.price.toLocaleString()} per plot
+                {property.price.toLocaleString()}
               </p>
             </div>
 
@@ -124,7 +124,6 @@ export default async function LandDetailsPage({
                 property.location
               )}&output=embed`}
               className="w-full h-[400px] rounded-xl"
-              loading="lazy"
             />
           </div>
         )}

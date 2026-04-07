@@ -93,7 +93,7 @@ export default function BookInspection() {
 
                   <input
                     name="email"
-                    placeholder="Work Email"
+                    placeholder="Email"
                     className="w-full bg-[#D18508] border border-white/80 p-4 rounded-xl"
                   />
 

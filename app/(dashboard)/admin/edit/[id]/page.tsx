@@ -57,6 +57,22 @@ export default function EditProperty() {
         }
       />
 
+      <input
+        className="input mb-3"
+        value={form.price || ""}
+        onChange={(e) =>
+          setForm({ ...form, price: e.target.value })
+        }
+      />
+
+      <input
+        className="input mb-3"
+        value={form.description || ""}
+        onChange={(e) =>
+          setForm({ ...form, description: e.target.value })
+        }
+      />
+
       <button
         onClick={updateProperty}
         className="bg-[#0B0F5C] text-white px-6 py-3 rounded"
