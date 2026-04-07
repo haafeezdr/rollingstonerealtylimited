@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import { databases } from "@/lib/appwrite";
+import BookInspection from "../forms/BookInspection";
 
 const Hero = () => {
   const [video, setVideo] = useState("");
@@ -63,9 +64,7 @@ const Hero = () => {
             Invest, buy and build your dream home with ease.
           </p>
 
-          <button className="mt-6 bg-[#D18508] text-white px-6 py-3 rounded-xl font-semibold">
-            Book Inspection
-          </button>
+          <BookInspection />
         </div>
       </div>
 
