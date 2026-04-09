@@ -1,3 +1,4 @@
+import BookInspection from "@/components/forms/BookInspection";
 import Link from "next/link";
 
 export default function AboutPage() {
@@ -154,16 +155,12 @@ export default function AboutPage() {
             Ready to Own Your Dream Property?
           </h2>
 
-          <p className="text-white/70 mt-4">
+          <p className="text-white/70 m-4">
             Book a site inspection today and take the first step
             toward owning your future.
           </p>
 
-          <Link href="/">
-            <button className="mt-8 bg-[#D18508] px-8 py-3 rounded-xl font-semibold">
-              Book Inspection
-            </button>
-          </Link>
+          <BookInspection />
 
         </div>
       </section>

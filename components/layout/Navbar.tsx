@@ -41,9 +41,9 @@ export default function Navbar() {
           </button>
 
           {/* Desktop button only */}
-          <button className="hidden md:block bg-[#D18508] text-white px-6 py-2 rounded-lg hover:bg-[#D18508]/90">
+          <Link href="/earn" className="hidden md:block bg-[#D18508] text-white px-6 py-2 rounded-lg hover:bg-[#D18508]/90">
             Earn With Us
-          </button>
+          </Link>
         </div>
       </div>
 

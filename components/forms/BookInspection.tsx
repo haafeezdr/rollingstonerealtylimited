@@ -56,11 +56,11 @@ export default function BookInspection() {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-2xl bg-[#D18508] text-white rounded-2xl shadow-2xl max-h-[90vh] overflow-y-auto"
+            className="w-full max-w-2xl bg-[#D18508] text-white rounded-2xl shadow-2xl max-h-[70vh] overflow-y-auto"
           >
             {!success ? (
               <>
-                <div className="flex justify-between items-center border-b border-white/80 p-6">
+                <div className="flex justify-between items-center border-b border-white/80 pt-20 px-6">
                   <h2 className="text-xl font-semibold">
                     Book Site Inspection
                   </h2>
@@ -122,6 +122,12 @@ export default function BookInspection() {
                     name="message"
                     placeholder="Tell us about your investment goals..."
                     className="w-full bg-[#D18508] border border-white/80 p-4 rounded-xl h-32"
+                  />
+
+                  <input
+                    name="marketer"
+                    placeholder="Marketers Name"
+                    className="w-full bg-[#D18508] border border-white/80 p-4 rounded-xl"
                   />
 
                   <div className="flex gap-3">

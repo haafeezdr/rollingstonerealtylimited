@@ -26,7 +26,7 @@ export default function TeamCard({
       />
 
       {/* Overlay */}
-      <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex flex-col items-center justify-center text-white">
+      <div className="absolute inset-0 md:bg-black/60 bg-gradient-to-t from-black/80 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition flex flex-col items-center justify-end md:justify-center text-white p-4">
         
         <h3 className="text-lg font-semibold">
           {name}
@@ -55,11 +55,11 @@ export default function TeamCard({
         </div>
 
       </div>
-        <h3 className="text-lg text-center font-semibold">
+        <h3 className=" text-lg text-center font-semibold">
           {name}
         </h3>
 
-        <p className="text-sm text-center mb-4">
+        <p className=" text-sm text-center mb-4">
           {role}
         </p>
     </div>
