@@ -63,7 +63,7 @@ export default function BookInspection() {
                 <div className="flex justify-between items-center border-b border-white/80 pt-20 px-6">
                   <h2 className="text-xl font-semibold">
                     Book Site Inspection
-                  </h2>
+                  </h2> 
 
                   <button
                     onClick={() => setOpen(false)}

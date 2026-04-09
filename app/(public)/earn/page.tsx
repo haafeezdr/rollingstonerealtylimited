@@ -85,27 +85,18 @@ export default function EarnWithUs() {
             </div>
 
             <div className="grid sm:grid-cols-2 gap-4">
-              <select className="border p-3 rounded-lg">
-                <option>Select Location</option>
-                <option>Abuja</option>
-                <option>Lagos</option>
-              </select>
+             
+                <input
+                    type="file"
+                    placeholder="Upload Passport Photo"
+                    className="border p-3 rounded-lg"
+                />  
 
-              <input
-                placeholder="Enter 11-digit NIN"
-                className="border p-3 rounded-lg"
-              />
-            </div>
-
-            <div className="grid sm:grid-cols-2 gap-4">
-              <input
-                type="file"
-                className="border p-3 rounded-lg"
-              />
-              <input
-                type="file"
-                className="border p-3 rounded-lg"
-              />
+                <input
+                    type="file"
+                    placeholder="Upload Valid ID"
+                    className="border p-3 rounded-lg"
+                />
             </div>
 
             <div className="grid sm:grid-cols-2 gap-4">
