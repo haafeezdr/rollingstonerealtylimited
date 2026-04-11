@@ -32,7 +32,7 @@ export default function EarnWithUs() {
               <div>
                 <p className="font-semibold">Contact Us</p>
                 <p className="text-gray-600">
-                  +234-807-491-8900
+                  +234-806 772 3726
                 </p>
               </div>
             </div>
@@ -84,20 +84,6 @@ export default function EarnWithUs() {
               </select>
             </div>
 
-            <div className="grid sm:grid-cols-2 gap-4">
-             
-                <input
-                    type="file"
-                    placeholder="Upload Passport Photo"
-                    className="border p-3 rounded-lg"
-                />  
-
-                <input
-                    type="file"
-                    placeholder="Upload Valid ID"
-                    className="border p-3 rounded-lg"
-                />
-            </div>
 
             <div className="grid sm:grid-cols-2 gap-4">
               <input
@@ -111,7 +97,7 @@ export default function EarnWithUs() {
             </div>
 
             <textarea
-              placeholder="Address"
+              placeholder="House Address"
               className="border p-3 rounded-lg w-full"
             />
 

@@ -13,7 +13,7 @@ export default function FloatingContact() {
 
       {/* WhatsApp */}
       <a
-        href="https://wa.me/2348012345678"
+        href="https://wa.me/2348067723726"
         target="_blank"
         className="flex items-center gap-2 md:gap-3 bg-green-500 text-white px-3 md:px-4 py-2.5 md:py-3 rounded-full shadow-lg hover:scale-105 transition animate-pulse"
       >
@@ -25,7 +25,7 @@ export default function FloatingContact() {
 
       {/* Call */}
       <a
-        href="tel:+2348012345678"
+        href="tel:+2348067723726"
         className="flex items-center gap-2 md:gap-3 bg-[#D18508] text-white px-3 md:px-4 py-2.5 md:py-3 rounded-full shadow-lg hover:scale-105 transition"
       >
         <Phone size={20} />

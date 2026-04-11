@@ -24,10 +24,10 @@ export default function Navbar() {
 
         {/* Desktop Nav */}
         <nav className="hidden md:flex gap-6 lg:gap-10">
-          <Link href="/#about" className="text-lg lg:text-xl hover:text-[#D18508]">About</Link>
-          <Link href="/#services" className="text-lg lg:text-xl hover:text-[#D18508]">Services</Link>
-          <Link href="/#properties" className="text-lg lg:text-xl hover:text-[#D18508]">Properties</Link>
-          <Link href="/#team" className="text-lg lg:text-xl hover:text-[#D18508]">Team</Link>
+          <Link href="/#about" className="text-lg font-bold lg:text-xl hover:text-[#D18508]">About</Link>
+          <Link href="/#services" className="text-lg font-bold lg:text-xl hover:text-[#D18508]">Services</Link>
+          <Link href="/#properties" className="text-lg font-bold lg:text-xl hover:text-[#D18508]">Properties</Link>
+          <Link href="/#team" className="text-lg font-bold lg:text-xl hover:text-[#D18508]">Team</Link>
         </nav>
 
         <div className="flex items-center gap-3">

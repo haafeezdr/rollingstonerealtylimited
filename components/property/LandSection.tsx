@@ -42,8 +42,8 @@ export default async function LandSection() {
               slug={property.slug}
               title={property.title}
               location={property.location}
-              price={`₦${property.price.toLocaleString()} per plot`}
-              size={`${property.size} sqm`}
+              price={property.price.toLocaleString()}
+              size={property.size}
               titleDoc={property.titleDoc}
               mapLink={property.mapLink}
             />
