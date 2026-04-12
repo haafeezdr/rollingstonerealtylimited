@@ -7,7 +7,7 @@ export default async function TeamSection() {
   const featured = team.slice(0, 3);
 
   return (
-    <section className="py-16 md:py-24 bg-gray-50">
+    <section id="team" className="py-16 md:py-24 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 md:px-6">
 
         <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-3 mb-8 md:mb-10 w-full">

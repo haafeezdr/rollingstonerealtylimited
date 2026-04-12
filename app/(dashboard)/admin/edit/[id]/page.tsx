@@ -59,6 +59,14 @@ export default function EditProperty() {
 
       <input
         className="input mb-3"
+        value={form.size || ""}
+        onChange={(e) =>
+          setForm({ ...form, size: e.target.value })
+        }
+      />
+
+      <input
+        className="input mb-3"
         value={form.price || ""}
         onChange={(e) =>
           setForm({ ...form, price: e.target.value })

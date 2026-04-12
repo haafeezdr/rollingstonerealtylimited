@@ -56,15 +56,19 @@ const Hero = () => {
 
       <div className="relative z-10 h-full flex items-center justify-center">
         <div className="text-center text-white px-4 max-w-3xl">
-          <h1 className="text-5xl md:text-6xl font-bold">
+
+          <h1 className="text-5xl md:text-6xl font-bold animate-fade-up">
             Find Your Dream Property in Nigeria
           </h1>
 
-          <p className="mt-4 text-lg">
+          <p className="mt-4 text-lg animate-fade-up [animation-delay:200ms]">
             Invest, buy and build your dream home with ease.
           </p>
 
-          <BookInspection />
+          <div className="animate-fade-up [animation-delay:400ms] pt-6">
+            <BookInspection />
+          </div>
+
         </div>
       </div>
 

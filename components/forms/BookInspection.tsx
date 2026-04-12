@@ -44,14 +44,14 @@ export default function BookInspection() {
     <>
       <button
         onClick={() => setOpen(true)}
-        className="bg-[#D18508] text-white px-6 py-3 rounded-xl font-semibold"
+        className="border-3 border-[#D18508] text-white px-6 py-3 rounded-xl font-semibold"
       >
         Book Inspection
       </button>
 
       {open && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm p-4"
           onClick={() => setOpen(false)}
         >
           <div

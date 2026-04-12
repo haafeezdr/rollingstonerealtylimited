@@ -104,7 +104,7 @@ export default async function LandDetailsPage({
 
               <ul className="mt-3 text-gray-600 space-y-1">
                 <li>• Initial Deposit: 50%</li>
-                <li>• Duration: Up to 6 months</li>
+                <li>• Duration: 3 to 6 months</li>
                 <li>• Flexible schedule</li>
               </ul>
             </div>

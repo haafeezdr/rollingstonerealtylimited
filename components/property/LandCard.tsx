@@ -53,7 +53,7 @@ export default function LandCard({
         </button>
 
         <span className="absolute top-3 left-3 md:top-4 md:left-4 bg-[#D18508] text-white text-xs px-2 md:px-3 py-1 rounded-full">
-          Land For Sale
+          On Sale
         </span>
 
         {images.length > 1 && (
@@ -87,8 +87,8 @@ export default function LandCard({
           {price}
         </p>
 
-        <div className="mt-2 md:mt-3 text-xs md:text-sm text-gray-600 space-y-1">
-          <p><strong>Plot Size:</strong> {size}</p>
+        <div className="my-2 md:my-3 text-xs md:text-sm text-gray-600 space-y-1">
+          <p><strong>Plot Sizes:</strong> {size}</p>
           <p><strong>Title:</strong> {titleDoc}</p>
         </div>
 
