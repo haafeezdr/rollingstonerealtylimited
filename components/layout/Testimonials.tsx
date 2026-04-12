@@ -6,8 +6,32 @@ const testimonials = [
   {
     name: "Amina Bello",
     role: "Investor",
-    text: "Investing in Amber Hills was one of the best decisions I've made. The development pace is impressive and the ROI projections are highly promising.",
+    text: "Investing in Green Hills was one of the best decisions I've made. The development pace is impressive and the ROI projections are highly promising.",
     initials: "AB",
+  },
+  {
+    name: "Engr Okoro",
+    role: "Engineer",
+    text: "I have enjoyed good discounts from Rolling Stone Realty Ltd as a returning subscriber",
+    initials: "EO",
+  },
+  {
+    name: "Ferdinand",
+    role: "Backend Developer",
+    text: "As a young tech bro the only way I was able to afford my own space was through a payment plan. Paying in installment was a huge help.",
+    initials: "FO",
+  },
+  {
+    name: "Mr Gana",
+    role: "Driver",
+    text: "I am surprised at how quick I was given my land ownership documents. Really appreciate the speed.",
+    initials: "MG",
+  },
+  {
+    name: "Mrs Chioma",
+    role: "Store Owner",
+    text: "I love the fact inspection is free of charge",
+    initials: "MC",
   },
   {
     name: "Dr. Samuel Adeyemi",
@@ -16,16 +40,28 @@ const testimonials = [
     initials: "SA",
   },
   {
+    name: "Dr. George",
+    role: "Medical Doctor",
+    text: "I didn't have much time to go for an inspection but I sent my brother in my stead who also took a live video of the site for me. Suffice to say, I was satisfied, made payments and had my documents delivered to my office",
+    initials: "DG",
+  },
+  {
     name: "Femi Ojo",
     role: "Real Estate Investor",
-    text: "The strategic location guarantees appreciation. As an investor, the secure FCDA title was the absolute clincher for me.",
+    text: "The strategic location guarantees appreciation. As an investor, the secure FCDA CofO title was the absolute clincher for me.",
     initials: "FO",
   },
   {
-    name: "Ngozi Okafor",
+    name: "Madam Janet",
+    role: "Civil Servant",
+    text: "I never thought I could own land in a city like Abuja, but my marketer told me all about land banking which I keyed into and today through her guidance,  I an a land lady",
+    initials: "MJ",
+  },
+  {
+    name: "Arc Eniola",
     role: "Home Buyer",
-    text: "Smooth process from start to finish. I now own land in a fast-growing area.",
-    initials: "NO",
+    text: "I saw a drone shot video of Brick City Estate Kuje on Instagram which made me fall in love with the place. I came for an inspection though I ended up subscribing to another estate for family convenience. I may still subscribe to Brick City Kuje because I love the layout. We'll see how it goes",
+    initials: "AE",
   },
 ];
 

@@ -30,7 +30,7 @@ export default function WhyChooseUs() {
               Easy Process
             </h3>
             <p className="text-gray-500">
-              Buy or rent in simple steps.
+              Invest, Buy and Build in simple steps.
             </p>
           </div>
         </div>
