@@ -33,7 +33,7 @@ function AboutSection() {
             
             <div>
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800">
-                <CountUp end={5} duration={5} />
+                <CountUp end={3} duration={5} />
               </h3>
               <p className="text-gray-600 mt-1 text-xs sm:text-sm md:text-base">
                 Years of Impact
@@ -42,19 +42,10 @@ function AboutSection() {
 
             <div>
               <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800">
-                <CountUp end={352} duration={5} separator="," />
+                <CountUp end={352} duration={10} separator="," />
               </h3>
               <p className="text-gray-600 mt-1 text-xs sm:text-sm md:text-base">
                 Plots Delivered
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800">
-                <CountUp end={20} duration={5} />+
-              </h3>
-              <p className="text-gray-600 mt-1 text-xs sm:text-sm md:text-base">
-                Estates Delivered
               </p>
             </div>
 

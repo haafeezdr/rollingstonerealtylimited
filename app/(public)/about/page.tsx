@@ -147,6 +147,58 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* OFFICE INFO */}
+     <section className="py-16 md:py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 md:gap-12 items-center">
+
+          {/* INFO */}
+          <div>
+            <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-6">
+              Visit Our Office
+            </h2>
+
+            <p className="text-gray-600 mb-6 text-sm md:text-base">
+              We are always available to guide you through your real estate journey.
+            </p>
+
+            <div className="space-y-4 text-gray-700 text-sm md:text-base">
+
+              <p>
+                📍 <strong>Address:</strong><br />
+                Garki II, Abuja, Nigeria
+              </p>
+
+              <p>
+                🕒 <strong>Office Hours:</strong><br />
+                Mon – Fri: 9AM – 5PM<br />
+                Saturday: 10AM – 3PM<br />
+                Sunday: 1PM – 5PM
+              </p>
+
+              <a
+                href="https://maps.app.goo.gl/sVfjxKpbYJXnQSCB8"
+                target="_blank"
+                className="inline-block mt-4 text-[#D18508] font-semibold"
+              >
+                Get Directions →
+              </a>
+
+            </div>
+          </div>
+
+          {/* MAP */}
+          <div className="w-full h-[300px] sm:h-[350px] md:h-[450px] rounded-2xl overflow-hidden shadow-lg">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3940.36406889933!2d7.493083475018907!3d9.030514691030868!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zOcKwMDEnNDkuOSJOIDfCsDI5JzQ0LjQiRQ!5e0!3m2!1sen!2sng!4v1776015495656!5m2!1sen!2sng"
+              className="w-full h-full border-0"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="py-20 bg-[#05082E] text-white text-center">
         <div className="max-w-4xl mx-auto px-4">
