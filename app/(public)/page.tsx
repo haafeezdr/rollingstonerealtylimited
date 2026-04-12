@@ -6,7 +6,7 @@ import LandSection from "@/components/property/LandSection";
 import TeamSection from "@/components/team/TeamSection";
 import Testimonials from "@/components/layout/Testimonials";
 import FAQ from "@/components/layout/FAQ";
-// import BlogSection from "@/components/layout/BlogSection";
+import BlogSection from "@/components/blog/BlogSection";
 
 const Page = () => {
   return (
@@ -15,9 +15,9 @@ const Page = () => {
         <AboutSection />
         <ServiceSection />
         <LandSection />
+        <BlogSection />
         <TeamSection />
         <Testimonials />
-        {/* <BlogSection /> */}
         <FAQ />
       </div>
   );

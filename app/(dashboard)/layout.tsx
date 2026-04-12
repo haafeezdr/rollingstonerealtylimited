@@ -31,6 +31,8 @@ export default function DashboardLayout({
           <Link href="/admin/team">Team</Link>
           <Link href="/admin/team/upload">Upload Team</Link>
           <Link href="/admin/hero">Hero Section</Link>
+          <Link href="/admin/blog">Blog</Link>
+
         </nav>
 
         <button

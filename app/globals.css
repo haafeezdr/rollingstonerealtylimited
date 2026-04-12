@@ -173,3 +173,22 @@ html {
     transform: translateX(-50%);
   }
 }
+
+.blog-track {
+  display: flex;
+  width: max-content;
+  animation: blogMove 35s linear infinite;
+}
+
+.blog-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes blogMove {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
