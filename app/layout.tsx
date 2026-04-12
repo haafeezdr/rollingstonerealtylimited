@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import FloatingContact from "@/components/shared/FloatingContact";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata = {
   title: "Rolling Stone Realty Limited",
@@ -17,6 +18,7 @@ export default function RootLayout({
   return (
     <html lang="en" data-scroll-behavior="smooth">
       <body className="bg-white text-gray-900">
+        <Analytics />
         <Navbar />
         <main className="min-h-screen">{children}</main>
         <Footer />

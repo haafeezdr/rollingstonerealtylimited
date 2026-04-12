@@ -45,7 +45,7 @@ export default function LoginPage() {
           onChange={(e) => setPassword(e.target.value)}
         />
 
-        <button className="bg-[#0B0F5C] text-white w-full py-3 rounded-lg">
+        <button className="bg-[#007bff] hover:bg-[#0056b3] text-white w-full py-3 rounded-lg">
           Login
         </button>
       </form>

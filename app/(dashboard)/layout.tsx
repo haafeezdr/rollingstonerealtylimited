@@ -37,7 +37,7 @@ export default function DashboardLayout({
 
         <button
           onClick={logout}
-          className="mt-10 bg-red-500 px-4 py-2 rounded"
+          className="mt-10 bg-[#007bff] hover:bg-[#0056b3] text-white px-4 py-2 rounded"
         >
           Logout
         </button>
