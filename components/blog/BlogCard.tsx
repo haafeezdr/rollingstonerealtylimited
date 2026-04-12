@@ -7,20 +7,29 @@ interface Props {
   title: string;
   description: string;
   image: string;
+  date: string;
 }
 
-export default function BlogCard({ id, title, description, image }: Props) {
+export default function BlogCard({ id, title, description, image, date }: Props) {
   return (
-    <div className="min-w-[280px] md:min-w-[360px] bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition">
+    <div className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-all duration-300 flex flex-col h-full">
 
-      <img
-        src={image}
-        alt={title}
-        className="h-44 md:h-52 w-full object-cover"
-      />
+      {/* IMAGE (FIXED) */}
+      <div className="relative h-80 md:h-88 lg:h-96 w-full overflow-hidden">
+        <img
+          src={image}
+          alt={title}
+          className="w-full h-full object-cover"
+        />
 
-      <div className="p-4">
-        <h3 className="font-semibold text-lg line-clamp-2">
+        {/* Optional gradient for better text contrast */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
+      </div>
+
+      {/* CONTENT */}
+      <div className="p-5 flex flex-col flex-grow">
+
+        <h3 className="font-semibold text-base md:text-lg text-gray-800 line-clamp-2">
           {title}
         </h3>
 
@@ -28,12 +37,14 @@ export default function BlogCard({ id, title, description, image }: Props) {
           {description}
         </p>
 
-        <Link
-          href={`/blog/${id}`}
-          className="inline-block mt-3 text-[#D18508] text-sm font-medium"
-        >
-          Read More →
-        </Link>
+        <p className="text-xs text-gray-500 mt-2">
+            {new Date(date).toLocaleDateString("en-GB", {
+                day: "numeric",
+                month: "long",
+                year: "numeric",
+            })}
+         </p>
+
       </div>
     </div>
   );

@@ -34,25 +34,27 @@ const Hero = () => {
     <section className="relative h-screen w-full overflow-hidden">
 
       {video && (
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          preload="metadata"
-          className="absolute top-0 left-0 w-full h-full object-cover"
-        >
-          <source
-            src={video.replace(
-              "/upload/",
-              "/upload/q_auto,f_auto,vc_auto,so_0/"
-            )}
-            type="video/mp4"
-          />
-        </video>
-      )}
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            webkit-playsinline="true"
+            preload="metadata"
+            poster="/images/hero-fallback.jpg"
+            className="absolute top-0 left-0 w-full h-full object-cover"
+          >
+            <source
+              src={video.replace(
+                "/upload/",
+                "/upload/q_auto,f_mp4,so_0/"
+              )}
+              type="video/mp4"
+            />
+          </video>
+        )}
 
-      <div className="absolute inset-0 bg-black/30" />
+      <div className="absolute inset-0 bg-black/10" />
 
       <div className="relative z-10 h-full flex items-center justify-center">
         <div className="text-center text-white px-4 max-w-3xl">
