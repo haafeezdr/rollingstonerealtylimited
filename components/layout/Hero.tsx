@@ -41,7 +41,7 @@ const Hero = () => {
             playsInline
             webkit-playsinline="true"
             preload="metadata"
-            poster="/images/hero-fallback.jpg"
+            poster="/images/hero-fallback.png"
             className="absolute top-0 left-0 w-full h-full object-cover"
           >
             <source
