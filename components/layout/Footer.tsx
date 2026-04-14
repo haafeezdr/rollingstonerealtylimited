@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { Phone, Mail, MapPin } from "lucide-react";
+import { FaFacebook, FaInstagram, FaTiktok } from "react-icons/fa";
 
 export default function Footer() {
   return (
@@ -13,11 +14,38 @@ export default function Footer() {
           {/* Company */}
           <div>
             <h3 className="font-bold text-lg md:text-xl">
-              Rolling Stone Realty
+              Rolling Stone Realty Limited
             </h3>
             <p className="text-white/90 mt-3 text-sm leading-relaxed">
               Building Your Vision, Creating Reality.
             </p>
+
+            {/* Socials */}
+            <div className="flex gap-4 mt-5">
+              <a
+                href="https://facebook.com/rollingstonerealtyltd"
+                target="_blank"
+                className="hover:scale-110 transition"
+              >
+                <FaFacebook size={20} />
+              </a>
+
+              <a
+                href="https://instagram.com/rollingstonerealtyltd_official"
+                target="_blank"
+                className="hover:scale-110 transition"
+              >
+                <FaInstagram size={20} />
+              </a>
+
+              <a
+                href="https://tiktok.com/rollingstonerealtyltd"
+                target="_blank"
+                className="hover:scale-110 transition text-white font-bold"
+              >
+                <FaTiktok size={20} />
+              </a>
+            </div>
           </div>
 
           {/* Quick Links */}
@@ -27,17 +55,17 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 mt-3 text-white/90 text-sm">
               <li>
-                <Link href="#properties" className="hover:underline">
+                <Link href="/#properties" className="hover:underline">
                   Properties
                 </Link>
               </li>
               <li>
-                <Link href="#team" className="hover:underline">
+                <Link href="/#team" className="hover:underline">
                   Agents
                 </Link>
               </li>
               <li>
-                <Link href="#contact" className="hover:underline">
+                <Link href="/#contact" className="hover:underline">
                   Contact
                 </Link>
               </li>
@@ -51,20 +79,28 @@ export default function Footer() {
             </h4>
 
             <div className="mt-3 space-y-3 text-sm text-white/90">
+
               <div className="flex items-center gap-2">
                 <MapPin size={16} />
-                <span>Abuja, Nigeria</span>
+                <span>No 17, Zaria Street Garki 2 Abuja, Nigeria</span>
               </div>
 
-              <div className="flex items-center gap-2">
+              <a
+                href="tel:+2348067723726"
+                className="flex items-center gap-2 hover:underline"
+              >
                 <Phone size={16} />
-                <span>+234 906 089 2552</span>
-              </div>
+                <span>+234 806 772 3726</span>
+              </a>
 
-              <div className="flex items-center gap-2">
+              <a
+                href="mailto:rollingstonerealtyltdmedia@gmail.com"
+                className="flex items-center gap-2 hover:underline"
+              >
                 <Mail size={16} />
-                <span>rollingstonerealtyltdmedia@gmail.com</span>
-              </div>
+                <span>rollingstonerealtyltd@gmail.com</span>
+              </a>
+
             </div>
           </div>
 
@@ -78,10 +114,10 @@ export default function Footer() {
           <p>© 2026 Rolling Stone Realty</p>
 
           <div className="flex gap-4">
-            <Link href="#" className="hover:underline">
+            <Link href="/privacy" className="hover:underline">
               Privacy
             </Link>
-            <Link href="#" className="hover:underline">
+            <Link href="/terms" className="hover:underline">
               Terms
             </Link>
           </div>
