@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Can I pay in installments?",
     answer:
-      "Yes, flexible installment plans are available, 50% initial deposit and the remaining balance spread within a period of 3 to 6 months depending on the property.",
+      "Yes, flexible installment plans are available, 30% initial deposit and the remaining balance spread within a period of 6 to 12 months depending on the property.",
   },
   {
     question: "When can I start building on my plot?",

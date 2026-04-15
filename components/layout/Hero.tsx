@@ -30,6 +30,9 @@ const Hero = () => {
     }
   };
 
+
+  console.log("ENV:", process.env.NEXT_PUBLIC_APPWRITE_DATABASE_ID);
+  
   return (
     <section className="relative h-screen w-full overflow-hidden">
 
