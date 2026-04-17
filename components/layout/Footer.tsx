@@ -98,7 +98,7 @@ export default function Footer() {
                 className="flex items-center gap-2 hover:underline"
               >
                 <Mail size={16} />
-                <span>rollingstonerealtyltd@gmail.com</span>
+                <span>customercare.rollingstonerealty@gmail.com</span>
               </a>
 
             </div>

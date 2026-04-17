@@ -1,12 +1,15 @@
 "use client";
 
-import { Mail, MessageCircle } from "lucide-react";
+import 
+{
+  //  Mail, 
+  MessageCircle } from "lucide-react";
 
 interface TeamCardProps {
   name: string;
   role: string;
   image: string;
-  email: string;
+  // email: string;
   whatsapp: string;
 }
 
@@ -14,7 +17,7 @@ export default function TeamCard({
   name,
   role,
   image,
-  email,
+  // email,
   whatsapp,
 }: TeamCardProps) {
   return (
@@ -38,12 +41,12 @@ export default function TeamCard({
 
         <div className="flex gap-4">
           
-          <a
+          {/* <a
             href={`mailto:${email}`}
             className="bg-white text-black p-2 rounded-full"
           >
             <Mail size={18} />
-          </a>
+          </a> */}
 
           <a
             href={`https://wa.me/${whatsapp}`}

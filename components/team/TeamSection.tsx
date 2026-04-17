@@ -34,7 +34,7 @@ export default async function TeamSection() {
                 name={member.name}
                 role={member.role}
                 image={member.image}
-                email={member.email}
+                // email={member.email}
                 whatsapp={member.whatsapp}
               />
             </div>
@@ -49,7 +49,7 @@ export default async function TeamSection() {
               name={member.name}
               role={member.role}
               image={member.image}
-              email={member.email}
+              // email={member.email}
               whatsapp={member.whatsapp}
             />
           ))}

@@ -66,18 +66,6 @@ export default function EarnWithUs() {
                 <p className="text-gray-600">+234-806 772 3726</p>
               </div>
             </div>
-
-            <div className="bg-white rounded-xl p-5 shadow flex items-center gap-4">
-              <div className="bg-[#D18508] text-white p-3 rounded-full">
-                <Mail size={18} />
-              </div>
-              <div>
-                <p className="font-semibold">Send Message</p>
-                <p className="text-gray-600">
-                  rollingstonerealtyltd@gmail.com
-                </p>
-              </div>
-            </div>
           </div>
         </div>
 
