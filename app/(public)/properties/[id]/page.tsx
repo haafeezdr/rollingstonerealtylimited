@@ -115,10 +115,22 @@ export default async function LandDetailsPage({
         {/* MAP */}
         {property.mapLink && (
           <div className="mt-16">
-            <h2 className="text-2xl font-semibold mb-4">
+            <h2 className="text-2xl font-semibold mb-2">
               Location Map
             </h2>
-
+            <a
+              href={
+                property.mapLink
+                  ? property.mapLink
+                  : `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(property.location)}`
+              }
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 mb-4 bg-[#D18508] text-white px-5 py-3 rounded-lg hover:opacity-90 transition"
+            >
+              <MapPin size={18} />
+              Get Directions
+            </a>
             <iframe
               src={`https://www.google.com/maps?q=${encodeURIComponent(
                 property.location

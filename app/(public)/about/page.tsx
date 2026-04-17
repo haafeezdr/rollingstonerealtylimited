@@ -9,7 +9,7 @@ export default function AboutPage() {
       <section className="bg-gray-900 text-white py-24">
         <div className="max-w-6xl mx-auto px-4 text-center">
           <h1 className="text-4xl md:text-6xl font-bold">
-            About Rolling Stone Realty
+            Rolling Stone Realty Limited
           </h1>
           <p className="mt-6 text-gray-300 max-w-2xl mx-auto">
             Delivering trusted real estate investment opportunities
@@ -81,7 +81,7 @@ export default function AboutPage() {
         <div className="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
 
           <div>
-            <h3 className="text-4xl font-bold text-[#D18508]">5+</h3>
+            <h3 className="text-4xl font-bold text-[#D18508]">3+</h3>
             <p className="text-gray-600 mt-2">Years Experience</p>
           </div>
 
@@ -91,8 +91,8 @@ export default function AboutPage() {
           </div>
 
           <div>
-            <h3 className="text-4xl font-bold text-[#D18508]">20+</h3>
-            <p className="text-gray-600 mt-2">Estates</p>
+            <h3 className="text-4xl font-bold text-[#D18508]">2</h3>
+            <p className="text-gray-600 mt-2">Estates Under Development</p>
           </div>
 
           <div>
