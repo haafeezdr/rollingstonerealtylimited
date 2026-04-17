@@ -19,7 +19,7 @@ export default async function TeamPage() {
               name={member.name}
               role={member.role}
               image={member.image}
-              email={member.email}
+              // email={member.email}
               whatsapp={member.whatsapp}
             />
           ))}
