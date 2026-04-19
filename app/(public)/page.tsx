@@ -1,3 +1,5 @@
+export const revalidate = 15;
+
 
 import Hero from "@/components/layout/Hero";
 import AboutSection from "@/components/layout/AboutSection";
