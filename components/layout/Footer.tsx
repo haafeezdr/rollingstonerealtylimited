@@ -14,7 +14,7 @@ export default function Footer() {
           {/* Company */}
           <div>
             <h3 className="font-bold text-lg md:text-xl">
-              Rolling Stone Realty Limited
+              Rolling Stone Realty Ltd
             </h3>
             <p className="text-white/90 mt-3 text-sm leading-relaxed">
               Building Your Vision, Creating Reality.
@@ -106,7 +106,7 @@ export default function Footer() {
 
         {/* Bottom */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-3 text-sm text-white/90">
-          <p>© 2026 Rolling Stone Realty</p>
+          <p>© 2026 Rolling Stone Realty Ltd</p>
 
           <div className="flex gap-4">
             <Link href="/privacy" className="hover:underline">
