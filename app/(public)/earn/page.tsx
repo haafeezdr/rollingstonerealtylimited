@@ -18,10 +18,10 @@ export default function EarnWithUs() {
 
     try {
       await emailjs.sendForm(
-        "service_bhi43ig",
-        "template_2xps5k9",
+        "sservice_kvl4dq7",
+        "template_rkshq7r",
         formRef.current,
-        "sTBkU_47hMAoqEVBA"
+        "HwTpA4tRzeuc_hEnF"
       );
 
       setSuccess(true);

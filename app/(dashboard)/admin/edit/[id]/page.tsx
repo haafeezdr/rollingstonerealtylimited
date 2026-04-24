@@ -80,6 +80,16 @@ export default function EditProperty() {
           setForm({ ...form, description: e.target.value })
         }
       />
+{/* 
+      <input
+        className="input mb-3"
+        type="file"
+        value={form.images || ""}
+        onChange={(e) =>
+          setForm({ ...form, images: e.target.files })
+        }
+      /> */}
+
 
       <button
         onClick={updateProperty}

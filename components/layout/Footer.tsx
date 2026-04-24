@@ -23,7 +23,7 @@ export default function Footer() {
             {/* Socials */}
             <div className="flex gap-4 mt-5">
               <a
-                href="https://facebook.com/rollingstonerealtyltd"
+                href="https://facebook.com/RollingStoneRealtyLtd"
                 target="_blank"
                 className="hover:scale-110 transition"
               >
@@ -39,7 +39,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="https://tiktok.com/rollingstonerealtyltd"
+                href="https://tiktok.com/@rollingstonerealtyltd"
                 target="_blank"
                 className="hover:scale-110 transition text-white font-bold"
               >
@@ -62,11 +62,6 @@ export default function Footer() {
               <li>
                 <Link href="/#team" className="hover:underline">
                   Agents
-                </Link>
-              </li>
-              <li>
-                <Link href="/#contact" className="hover:underline">
-                  Contact
                 </Link>
               </li>
             </ul>

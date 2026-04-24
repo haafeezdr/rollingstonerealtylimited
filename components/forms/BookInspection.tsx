@@ -19,10 +19,10 @@ export default function BookInspection() {
 
     try {
       await emailjs.sendForm(
-        "service_vgw90fj",
-        "template_o9j39ct",
+        "service_kvl4dq7",
+        "template_kgt1ddq",
         formRef.current,
-        "sTBkU_47hMAoqEVBA"
+        "HwTpA4tRzeuc_hEnF"
       );
 
       setSuccess(true);
