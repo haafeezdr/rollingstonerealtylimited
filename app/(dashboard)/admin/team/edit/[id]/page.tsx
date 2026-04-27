@@ -57,6 +57,14 @@ export default function EditTeam() {
         }
       />
 
+      <input
+        className="input mb-3"
+        value={form.whatsapp || ""}
+        onChange={(e) =>
+          setForm({ ...form, whatsapp: e.target.value })
+        }
+      />
+
       <button
         onClick={updateMember}
         className="bg-[#D18508] text-white px-6 py-3 rounded"

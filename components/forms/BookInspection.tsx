@@ -130,6 +130,12 @@ export default function BookInspection() {
                     className="w-full bg-[#D18508] border border-white/80 p-4 rounded-xl"
                   />
 
+                  <input
+                    name="marketer_phone"
+                    placeholder="Marketers Phone Number"
+                    className="w-full bg-[#D18508] border border-white/80 p-4 rounded-xl"
+                  />
+
                   <div className="flex gap-3">
                     <button
                       type="button"
