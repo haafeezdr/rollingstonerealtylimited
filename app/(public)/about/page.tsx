@@ -58,8 +58,8 @@ export default function AboutPage() {
               Our Mission
             </h3>
             <p className="text-gray-600">
-              To simplify property ownership by offering transparent,
-              secure, and profitable real estate investments.
+              Our mission is to deliver the dream of home ownership across Africa through providing genuine and affordable housing opportunities to individuals.
+              We are committted to making a positive and lasting impact.
             </p>
           </div>
 
@@ -68,8 +68,7 @@ export default function AboutPage() {
               Our Vision
             </h3>
             <p className="text-gray-600">
-              To become Nigeria’s most trusted real estate company
-              delivering premium developments nationwide.
+              We have a defining culture of doing much more than just selling Real Estate. Our Vision is to change the lives of our clients, customers and agents by building long lasting wealth through Real Estate and also giving back to the community in a big way.
             </p>
           </div>
 
