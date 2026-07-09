@@ -27,7 +27,7 @@ export default function BlogSection() {
       if (el.scrollLeft >= el.scrollWidth / 2) {
         el.scrollLeft = 0;
       }
-    }, 20);
+    }, 40);
 
     return () => clearInterval(interval);
   }, [blogs]);
