@@ -99,12 +99,12 @@ export default async function LandDetailsPage({
 
               <p className="text-gray-600">
                 Flexible installment payment available within
-                6 - 12 months with no added interest.
+                3 - 6 months with no added interest.
               </p>
 
               <ul className="mt-3 text-gray-600 space-y-1">
                 <li>• Initial Deposit: 30%</li>
-                <li>• Duration: 6 to 12 months</li>
+                <li>• Duration: 3 to 6 months</li>
                 <li>• Flexible schedule</li>
               </ul>
             </div>

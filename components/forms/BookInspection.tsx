@@ -113,7 +113,7 @@ export default function BookInspection() {
                     <option>GreenHills Estate Lugbe</option>
                     <option>Cheta City Katampe Extension</option>
                     <option>Paragon Hills 2 Katampe Extension</option>
-                    <option>Metro View Idu </option>
+                    <option>Elite City Pyakasa </option>
                     <option>Pine View Estate Guzape 2</option>
                     <option>Bricks City Estate Kuje</option>
                   </select>
