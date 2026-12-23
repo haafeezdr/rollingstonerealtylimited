@@ -18,9 +18,12 @@ export default function UploadProperty() {
     description: "",
     mapLink: "",
     images: [],
+    videos: [],
   });
 
   const [files, setFiles] = useState<FileList | null>(null);
+  const [videoFiles, setVideoFiles] = useState<FileList | null>(null);
+  
 
   const handleChange = (e: any) => {
     setForm({
@@ -34,6 +37,7 @@ export default function UploadProperty() {
 
     try {
       let uploadedImages: string[] = [];
+      let uploadedVideos: string[] = [];
 
       if (files) {
         for (let file of Array.from(files)) {
@@ -50,6 +54,21 @@ export default function UploadProperty() {
         }
       }
 
+      if (videoFiles) {
+        for (let file of Array.from(videoFiles)) {
+          const formData = new FormData();
+          formData.append("file", file);
+
+          const res = await fetch("/api/upload", {
+            method: "POST",
+            body: formData,
+          });
+
+          const data = await res.json();
+          uploadedVideos.push(data.secure_url);
+        }
+      }
+
       await databases.createDocument(
         process.env.NEXT_PUBLIC_APPWRITE_DATABASE_ID!,
         process.env.NEXT_PUBLIC_APPWRITE_COLLECTION_ID!,
@@ -57,6 +76,7 @@ export default function UploadProperty() {
         {
           ...form,
           images: uploadedImages,
+          videos: uploadedVideos,
         }
       );
 
@@ -92,11 +112,21 @@ export default function UploadProperty() {
           onChange={handleChange}
         />
 
+        <p className="font-medium">Property Images</p>
         <input
           type="file"
           multiple
           className="input"
           onChange={(e) => setFiles(e.target.files)}
+        />
+
+        <p className="font-medium">Property Videos</p>
+        <input
+          type="file"
+          multiple
+          accept="video/*"
+          className="input"
+          onChange={(e) => setVideoFiles(e.target.files)}
         />
 
         <button className="bg-[#0B0F5C] text-white w-full py-3 rounded-lg">
