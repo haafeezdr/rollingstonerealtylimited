@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import {
   Phone,
@@ -15,10 +14,10 @@ import {
 const quickLinks = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
-  { label: "Our Services", href: "/services" },
-  { label: "Properties", href: "/properties" },
+  { label: "Our Services", href: "/#services" },
+  { label: "Properties", href: "/#properties" },
   { label: "Our Team", href: "/team" },
-  { label: "Earn With Us", href: "/earn-with-us" },
+  { label: "Earn With Us", href: "/earn" },
 ];
 
 export default function Footer() {
@@ -28,9 +27,8 @@ export default function Footer() {
 
       <div className="relative mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-20">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
-
           {/* Brand */}
-          <div className="lg:col-span-1">
+          <div>
             <h2 className="font-serif text-2xl font-bold">
               Rolling Stone Realty
               <span className="block text-sm font-medium tracking-[0.2em] text-[#C65D21]">
@@ -39,9 +37,9 @@ export default function Footer() {
             </h2>
 
             <p className="mt-5 max-w-xs text-sm leading-7 text-white/60">
-              Building Your Vision, Creating Reality.
-              We help you find the right property and make
-              confident real estate investment decisions.
+              Building Your Vision, Creating Reality. We help you find
+              the right property and make confident real estate
+              investment decisions.
             </p>
 
             <div className="mt-6 flex gap-3">
@@ -77,7 +75,7 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Links */}
+          {/* Explore */}
           <div>
             <h3 className="text-sm font-bold uppercase tracking-[0.18em] text-[#C65D21]">
               Explore
@@ -159,20 +157,11 @@ export default function Footer() {
 
         <div className="my-12 border-t border-white/10" />
 
-        <div className="flex flex-col items-center justify-between gap-5 text-center text-xs text-white/45 md:flex-row md:text-left">
+        <div className="flex flex-col items-center justify-center gap-3 text-center text-xs text-white/45 md:flex-row">
           <p>
             © {new Date().getFullYear()} Rolling Stone Realty Ltd.
             All rights reserved.
           </p>
-
-          <div className="flex gap-6">
-            <Link href="/privacy" className="transition hover:text-white">
-              Privacy Policy
-            </Link>
-            <Link href="/terms" className="transition hover:text-white">
-              Terms & Conditions
-            </Link>
-          </div>
         </div>
       </div>
     </footer>

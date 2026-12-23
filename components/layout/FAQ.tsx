@@ -18,7 +18,7 @@ const faqs = [
   {
     question: "Can I pay in installments?",
     answer:
-      "Yes, flexible installment plans are available, 30% initial deposit and the remaining balance spread within a period of 3 to 6 months depending on the property.",
+      "Yes, flexible installment plans are available, with a 30% initial deposit and the remaining balance spread over 3 to 6 months, depending on the property.",
   },
   {
     question: "When can I start building on my plot?",
@@ -40,7 +40,6 @@ export default function FAQ() {
       <div className="pointer-events-none absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-orange-100/50 blur-3xl" />
 
       <div className="relative mx-auto max-w-5xl px-5 md:px-8">
-        {/* Heading */}
         <div className="mb-12 text-center md:mb-16">
           <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-[#FFF1E8] px-4 py-2 text-sm font-semibold text-[#A94B18]">
             <HelpCircle size={16} />
@@ -58,7 +57,6 @@ export default function FAQ() {
           </p>
         </div>
 
-        {/* Accordion */}
         <div className="space-y-4">
           {faqs.map((faq, index) => {
             const isOpen = openIndex === index;
@@ -127,7 +125,6 @@ export default function FAQ() {
           })}
         </div>
 
-        {/* Contact prompt */}
         <div className="mt-12 rounded-3xl bg-[#252525] px-6 py-8 text-center sm:px-10 md:mt-16 md:py-10">
           <h3 className="text-xl font-bold text-white sm:text-2xl">
             Still Have Questions?
@@ -139,7 +136,7 @@ export default function FAQ() {
           </p>
 
           <a
-            href="https://wa.me/"
+            href="https://wa.me/2348067723726"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#C65D21] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#A94B18]"
