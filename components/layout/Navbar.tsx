@@ -10,8 +10,8 @@ const links = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/#about" },
   { label: "Services", href: "/#services" },
-  { label: "Properties", href: "/#properties" },
-  { label: "Our Team", href: "/#team" },
+  { label: "Properties", href: "/properties" },
+  { label: "Our Team", href: "/team" },
 ];
 
 export default function Navbar() {

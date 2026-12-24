@@ -15,7 +15,7 @@ const quickLinks = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Our Services", href: "/#services" },
-  { label: "Properties", href: "/#properties" },
+  { label: "Properties", href: "/properties" },
   { label: "Our Team", href: "/team" },
   { label: "Earn With Us", href: "/earn" },
 ];

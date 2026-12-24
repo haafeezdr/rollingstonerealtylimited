@@ -238,7 +238,7 @@ export default function EarnWithUs() {
               </a>
 
               <a
-                href="mailto:info@rollingstonerealty.com"
+                href="mailto:customercare.rollingstonerealty@gmail.com"
                 className="flex items-center gap-4 rounded-xl border border-[#EEEEEE] p-5 transition hover:border-[#C65D21]"
               >
                 <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#FFF1E8] text-[#C65D21]">
