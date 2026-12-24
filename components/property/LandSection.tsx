@@ -11,7 +11,6 @@ function formatPropertyPrice(value: unknown): string {
 
   const raw = String(value).trim();
 
-  // Preserve prices that already contain currency symbols or text.
   if (!/^\d+(\.\d+)?$/.test(raw)) {
     return raw;
   }
@@ -26,7 +25,15 @@ function formatPropertyPrice(value: unknown): string {
 }
 
 export default async function LandSection() {
-  const properties = await getProperties();
+  let properties: any[] = [];
+  let hasError = false;
+
+  try {
+    properties = await getProperties();
+  } catch (error) {
+    hasError = true;
+    console.error("Failed to load homepage properties:", error);
+  }
 
   return (
     <section
@@ -64,7 +71,23 @@ export default async function LandSection() {
           </Link>
         </div>
 
-        {properties.length > 0 ? (
+        {hasError ? (
+          <div className="rounded-2xl border border-dashed border-gray-300 bg-white px-6 py-16 text-center">
+            <Building2
+              size={36}
+              className="mx-auto text-[#C65D21]"
+            />
+
+            <h3 className="mt-5 text-xl font-bold text-gray-900">
+              Properties Temporarily Unavailable
+            </h3>
+
+            <p className="mx-auto mt-2 max-w-md text-sm leading-7 text-gray-500">
+              We are having difficulty loading our property listings right
+              now. Please try again shortly or contact our team for assistance.
+            </p>
+          </div>
+        ) : properties.length > 0 ? (
           <>
             {/* Mobile horizontal cards */}
             <div className="-mx-5 flex snap-x snap-mandatory gap-5 overflow-x-auto px-5 pb-6 md:hidden">

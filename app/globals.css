@@ -85,8 +85,13 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-sans);
-  --font-mono: var(--font-geist-mono);
+
+  /* Inter loaded in app/layout.tsx */
+  --font-sans: var(--font-body);
+
+  /* System monospace fallback */
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
   --font-heading: var(--font-sans);
 
   --color-sidebar-ring: var(--sidebar-ring);
@@ -195,8 +200,13 @@ h6 {
 }
 
 @keyframes scroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 .blog-track {
@@ -210,8 +220,13 @@ h6 {
 }
 
 @keyframes blogMove {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 @keyframes slideIn {
@@ -219,6 +234,7 @@ h6 {
     transform: translateX(-24px);
     opacity: 0;
   }
+
   to {
     transform: translateX(0);
     opacity: 1;
