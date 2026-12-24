@@ -3,13 +3,20 @@
 
 import { useEffect, useState } from "react";
 import { databases } from "@/lib/appwrite";
-import { ArrowDown, Play } from "lucide-react";
+import { ArrowDown } from "lucide-react";
 import BookInspection from "../forms/BookInspection";
+
+type Announcement = {
+  enabled: boolean;
+  title: string;
+  message: string;
+};
 
 export default function Hero() {
   const [video, setVideo] = useState("");
   const [videoReady, setVideoReady] = useState(false);
   const [videoError, setVideoError] = useState(false);
+  const [announcement, setAnnouncement] = useState<Announcement | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -34,7 +41,26 @@ export default function Hero() {
       }
     }
 
+    async function fetchAnnouncement() {
+      try {
+        const response = await fetch("/api/hero-announcement", {
+          cache: "no-store",
+        });
+
+        if (!response.ok) return;
+
+        const data = await response.json();
+
+        if (active && data.enabled && data.title && data.message) {
+          setAnnouncement(data);
+        }
+      } catch (error) {
+        console.error("Unable to load homepage announcement:", error);
+      }
+    }
+
     fetchHero();
+    fetchAnnouncement();
 
     return () => {
       active = false;
@@ -81,7 +107,32 @@ export default function Hero() {
       <div className="pointer-events-none absolute -right-32 top-1/4 -z-10 h-[420px] w-[420px] rounded-full border border-white/10" />
       <div className="pointer-events-none absolute -right-20 top-1/3 -z-10 h-[300px] w-[300px] rounded-full border border-white/10" />
 
-      {/* CONTENT */}
+      {/* ANNOUNCEMENT CARD */}
+      {announcement?.enabled && (
+        <aside
+          aria-label="Company announcement"
+          className="absolute right-4 top-28 z-10 w-[205px] rounded-2xl border border-white/20 bg-[#292725]/85 p-4 text-white shadow-2xl shadow-black/20 backdrop-blur-xl transition-all duration-500 sm:right-8 sm:top-28 sm:w-[245px] lg:right-16 lg:top-32"
+        >
+          <div className="flex items-center gap-2">
+            <span className="h-2 w-2 rounded-full bg-[#E58A50]" />
+            <span className="text-[9px] font-bold uppercase tracking-[0.16em] text-orange-200">
+              A message from us
+            </span>
+          </div>
+
+          <h2 className="mt-3 text-base font-bold leading-snug sm:text-lg">
+            {announcement.title}
+          </h2>
+
+          <p className="mt-2 text-xs leading-5 text-white/80">
+            {announcement.message}
+          </p>
+
+          <div className="mt-3 h-0.5 w-10 rounded-full bg-[#C65D21]" />
+        </aside>
+      )}
+
+      {/* MAIN CONTENT */}
       <div className="mx-auto w-full max-w-[1440px] px-5 py-24 sm:px-8 lg:px-16 xl:px-24">
         <div className="max-w-3xl">
 

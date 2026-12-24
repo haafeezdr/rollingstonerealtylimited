@@ -13,6 +13,7 @@ import {
   Play,
   Video,
 } from "lucide-react";
+import HeroAnnouncementAdmin from "@/components/admin/HeroAnnouncementAdmin";
 
 const databaseId = process.env.NEXT_PUBLIC_APPWRITE_DATABASE_ID!;
 const siteCollectionId = process.env.NEXT_PUBLIC_APPWRITE_SITE_COLLECTION!;
@@ -220,6 +221,9 @@ export default function HeroAdmin() {
           <p>{success}</p>
         </div>
       )}
+
+      {/* Separate homepage announcement editor */}
+      <HeroAnnouncementAdmin />
 
       {/* Current video */}
       <section className="overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-sm">
