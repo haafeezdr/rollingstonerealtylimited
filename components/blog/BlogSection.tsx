@@ -2,8 +2,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ArrowRight, BookOpen, ChevronLeft, ChevronRight } from "lucide-react";
-import Link from "next/link";
+import { BookOpen, ChevronLeft, ChevronRight } from "lucide-react";
 import BlogCard from "./BlogCard";
 import { getBlogs } from "@/lib/blog";
 
@@ -113,13 +112,6 @@ export default function BlogSection() {
               <ChevronRight size={20} />
             </button>
 
-            <Link
-              href="/blog"
-              className="ml-2 inline-flex items-center gap-2 text-sm font-semibold text-[#C65D21] transition hover:text-[#A94B18]"
-            >
-              View All
-              <ArrowRight size={17} />
-            </Link>
           </div>
         </div>
 
