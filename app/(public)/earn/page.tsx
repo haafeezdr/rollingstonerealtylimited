@@ -249,7 +249,7 @@ export default function EarnWithUs() {
                     Email Us
                   </span>
                   <span className="mt-1 block break-all font-semibold">
-                    info@rollingstonerealty.com
+                    customercare.rollingstonerealty@gmail.com
                   </span>
                 </span>
               </a>
