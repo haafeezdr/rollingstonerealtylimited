@@ -33,7 +33,7 @@ export default function Navbar() {
           aria-label="Rolling Stone Realty homepage"
         >
           <Image
-            src="/images/logo.PNG"
+            src="/images/logo.png"
             alt="Rolling Stone Realty Ltd"
             width={200}
             height={80}
