@@ -1,6 +1,8 @@
+
 "use client";
 
 import React from "react";
+import { Quote, Star } from "lucide-react";
 
 const testimonials = [
   {
@@ -54,7 +56,7 @@ const testimonials = [
   {
     name: "Madam Janet",
     role: "Civil Servant",
-    text: "I never thought I could own land in a city like Abuja, but my marketer told me all about land banking which I keyed into and today through her guidance,  I an a land lady",
+    text: "I never thought I could own land in a city like Abuja, but my marketer told me all about land banking which I keyed into and today through her guidance, I an a land lady",
     initials: "MJ",
   },
   {
@@ -65,56 +67,104 @@ const testimonials = [
   },
 ];
 
-export default function Testimonials() {
+function TestimonialCard({
+  item,
+}: {
+  item: (typeof testimonials)[number];
+}) {
   return (
-    <section className="py-20 bg-[#D18508] overflow-hidden">
-      <div className="text-center mb-12 px-4">
-        <h2 className="text-4xl md:text-5xl font-bold">
-          Trusted by Smart{" "}
-          <span className="text-white">Investors and First Time Buyers.</span>
-        </h2>
-        <p className="mt-4 text-white max-w-2xl mx-auto">
-          Hear from families, investors, and business leaders who
-          have secured their future.
+    <article className="flex h-full min-h-[290px] w-[290px] shrink-0 flex-col justify-between rounded-2xl border border-gray-100 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:w-[340px] md:w-[390px]">
+      <div>
+        <div className="mb-5 flex items-center justify-between">
+          <div className="flex gap-1 text-[#C65D21]">
+            {Array.from({ length: 5 }).map((_, index) => (
+              <Star
+                key={index}
+                size={16}
+                fill="currentColor"
+                strokeWidth={1}
+              />
+            ))}
+          </div>
+
+          <Quote
+            size={30}
+            className="text-[#FFF1E8]"
+            fill="currentColor"
+          />
+        </div>
+
+        <p className="text-sm leading-7 text-[#666666] sm:text-base">
+          “{item.text}”
         </p>
       </div>
 
+      <div className="mt-7 flex items-center gap-3 border-t border-gray-100 pt-5">
+        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#FFF1E8] text-sm font-bold text-[#C65D21]">
+          {item.initials}
+        </div>
 
+        <div className="min-w-0">
+          <h3 className="truncate text-sm font-bold text-[#222222]">
+            {item.name}
+          </h3>
+          <p className="mt-1 text-xs text-[#888888]">
+            {item.role}
+          </p>
+        </div>
+      </div>
+    </article>
+  );
+}
 
-      {/* scrolling container */}
-      <div className="relative">
-        <div className="flex gap-4 md:gap-6 animate-scroll">
-          {[...testimonials, ...testimonials].map((item, index) => (
+export default function Testimonials() {
+  const repeatedTestimonials = [...testimonials, ...testimonials];
+
+  return (
+    <section className="relative overflow-hidden bg-[#F8F7F5] py-20 md:py-28">
+      {/* Decorative background */}
+      <div className="pointer-events-none absolute -left-32 top-10 h-80 w-80 rounded-full bg-[#FFF1E8] blur-3xl" />
+      <div className="pointer-events-none absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-orange-100/60 blur-3xl" />
+
+      <div className="relative mx-auto mb-12 max-w-7xl px-5 text-center md:mb-16 md:px-8">
+        <span className="mb-4 inline-block rounded-full bg-[#FFF1E8] px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-[#A94B18]">
+          Client Experiences
+        </span>
+
+        <h2 className="mx-auto max-w-4xl text-3xl font-bold leading-tight tracking-tight text-[#222222] sm:text-4xl md:text-5xl">
+          Trusted by Smart Investors
+          <span className="text-[#C65D21]">
+            {" "}and First-Time Buyers.
+          </span>
+        </h2>
+
+        <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-[#666666] sm:text-base">
+          Hear from families, investors and business leaders who have
+          experienced the Rolling Stone Realty difference.
+        </p>
+      </div>
+
+      {/* Scrolling testimonials */}
+      <div className="group relative">
+        {/* Side fades */}
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-8 bg-gradient-to-r from-[#F8F7F5] to-transparent sm:w-20" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-8 bg-gradient-to-l from-[#F8F7F5] to-transparent sm:w-20" />
+
+        <div className="flex w-max gap-5 animate-scroll group-hover:[animation-play-state:paused] group-focus-within:[animation-play-state:paused]">
+          {repeatedTestimonials.map((item, index) => (
             <div
-                key={`${item.name}-${index}`}
-                className="min-w-[280px] sm:min-w-[320px] md:min-w-[420px] bg-white rounded-2xl p-5 md:p-6 shadow-sm flex flex-col justify-between whitespace-normal"
+              key={`${item.name}-${index}`}
+              aria-hidden={index >= testimonials.length}
             >
-              <div className="flex gap-1 text-[#D18508] mb-3">
-                {"★★★★★"}
-              </div>
-
-              <p className="text-gray-600 text-sm leading-relaxed whitespace-normal">
-                "{item.text}"
-              </p>
-
-              <div className="flex items-center gap-3 mt-6">
-                <div className="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center font-semibold text-green-700">
-                  {item.initials}
-                </div>
-
-                <div>
-                  <p className="font-semibold text-sm">
-                    {item.name}
-                  </p>
-                  <p className="text-xs text-gray-500">
-                    {item.role}
-                  </p>
-                </div>
-              </div>
+              <TestimonialCard item={item} />
             </div>
           ))}
         </div>
       </div>
+
+      <p className="relative mt-10 px-5 text-center text-xs font-medium tracking-wide text-[#888888]">
+        Real experiences. Lasting relationships. Trusted property solutions.
+      </p>
     </section>
   );
 }

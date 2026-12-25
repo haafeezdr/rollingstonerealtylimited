@@ -1,35 +1,32 @@
+
 "use client";
 
 import { Phone, MessageCircle } from "lucide-react";
 
 export default function FloatingContact() {
   return (
-    <div className="fixed bottom-4 md:bottom-6 right-4 md:right-6 z-50 flex flex-col items-end gap-2 md:gap-3 group animate-[slideIn_0.6s_ease]">
-      
-      {/* Tooltip */}
-      <div className="bg-black text-white text-xs md:text-sm px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition whitespace-nowrap">
-        Need help? Talk to us
-      </div>
+    <div className="fixed bottom-5 right-4 z-50 flex flex-col items-end gap-3 md:bottom-7 md:right-7">
 
-      {/* WhatsApp */}
       <a
         href="https://wa.me/2348067723726"
         target="_blank"
-        className="flex items-center gap-2 md:gap-3 bg-green-500 text-white px-3 md:px-4 py-2.5 md:py-3 rounded-full shadow-lg hover:scale-105 transition animate-pulse"
+        rel="noopener noreferrer"
+        aria-label="Chat with us on WhatsApp"
+        className="group flex items-center gap-3 rounded-full bg-[#25D366] px-4 py-3 text-white shadow-xl transition duration-300 hover:-translate-y-1 hover:shadow-2xl"
       >
-        <MessageCircle size={20} />
-        <span className="hidden md:block font-medium">
-          WhatsApp
+        <MessageCircle size={21} />
+        <span className="hidden text-sm font-semibold md:block">
+          WhatsApp Us
         </span>
       </a>
 
-      {/* Call */}
       <a
         href="tel:+2348067723726"
-        className="flex items-center gap-2 md:gap-3 bg-[#D18508] text-white px-3 md:px-4 py-2.5 md:py-3 rounded-full shadow-lg hover:scale-105 transition"
+        aria-label="Call Rolling Stone Realty"
+        className="group flex items-center gap-3 rounded-full bg-[#C65D21] px-4 py-3 text-white shadow-xl transition duration-300 hover:-translate-y-1 hover:bg-[#A94B18] hover:shadow-2xl"
       >
-        <Phone size={20} />
-        <span className="hidden md:block font-medium">
+        <Phone size={21} />
+        <span className="hidden text-sm font-semibold md:block">
           Call Us
         </span>
       </a>

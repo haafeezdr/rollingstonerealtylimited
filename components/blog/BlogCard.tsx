@@ -1,6 +1,8 @@
+
 "use client";
 
-import Link from "next/link";
+import Image from "next/image";
+import { CalendarDays, ArrowUpRight } from "lucide-react";
 
 interface Props {
   id: string;
@@ -10,42 +12,69 @@ interface Props {
   date: string;
 }
 
-export default function BlogCard({ id, title, description, image, date }: Props) {
+export default function BlogCard({
+  title,
+  description,
+  image,
+  date,
+}: Props) {
+  const formattedDate = date
+    ? new Date(date).toLocaleDateString("en-GB", {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+      })
+    : "Latest update";
+
+  const validDate =
+    date && !Number.isNaN(new Date(date).getTime());
+
   return (
-    <div className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-all duration-300 flex flex-col h-full">
+    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-gray-900/10">
+      <div className="relative h-60 overflow-hidden bg-gray-100 sm:h-64">
+        {image ? (
+          <Image
+            src={image}
+            alt={title}
+            fill
+            sizes="(max-width: 768px) 85vw, (max-width: 1200px) 48vw, 32vw"
+            className="object-cover transition duration-700 group-hover:scale-110"
+          />
+        ) : (
+          <div className="flex h-full items-center justify-center bg-[#FFF1E8] text-sm font-medium text-[#C65D21]">
+            Blog image unavailable
+          </div>
+        )}
 
-      {/* IMAGE (FIXED) */}
-      <div className="relative h-80 md:h-88 lg:h-96 w-full overflow-hidden">
-        <img
-          src={image}
-          alt={title}
-          className="w-full h-full object-cover"
-        />
+        <div className="absolute inset-0 bg-gradient-to-t from-gray-950/40 via-transparent to-transparent" />
 
-        {/* Optional gradient for better text contrast */}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
+        <span className="absolute left-5 top-5 rounded-full bg-white/95 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.15em] text-[#C65D21] shadow-sm">
+          Real Estate Insights
+        </span>
       </div>
 
-      {/* CONTENT */}
-      <div className="p-5 flex flex-col flex-grow">
+      <div className="flex flex-grow flex-col p-6">
+        <div className="flex items-center gap-2 text-xs font-medium text-gray-400">
+          <CalendarDays size={15} className="text-[#C65D21]" />
+          {validDate ? formattedDate : "Latest update"}
+        </div>
 
-        <h3 className="font-semibold text-base md:text-lg text-gray-800 line-clamp-2">
+        <h3 className="mt-4 line-clamp-2 text-lg font-bold leading-snug text-gray-900 transition-colors group-hover:text-[#C65D21] sm:text-xl">
           {title}
         </h3>
 
-        <p className="text-sm text-gray-600 mt-2 line-clamp-2">
+        <p className="mt-3 line-clamp-3 text-sm leading-7 text-gray-600">
           {description}
         </p>
 
-        <p className="text-xs text-gray-500 mt-2">
-            {new Date(date).toLocaleDateString("en-GB", {
-                day: "numeric",
-                month: "long",
-                year: "numeric",
-            })}
-         </p>
-
+        <div className="mt-auto flex items-center gap-2 pt-6 text-sm font-semibold text-[#C65D21]">
+          <span>Latest update</span>
+          <ArrowUpRight
+            size={17}
+            className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+          />
+        </div>
       </div>
-    </div>
+    </article>
   );
 }
